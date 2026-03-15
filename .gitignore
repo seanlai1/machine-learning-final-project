@@ -1,0 +1,16 @@
+# Large data files (exceed GitHub's 100MB file limit)
+netflix.parquet
+data/combined_data_1.txt
+data/combined_data_2.txt
+data/combined_data_3.txt
+data/combined_data_4.txt
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
